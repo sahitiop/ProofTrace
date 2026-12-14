@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.data/
+.env*
+*.sqlite*
+*.db*
+*.pem
+*.jwk
+*.key
+*.prooftrace.json
+coverage/
+*.tsbuildinfo
+.DS_Store
